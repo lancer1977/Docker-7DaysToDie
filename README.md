@@ -106,3 +106,7 @@ Detailed documentation can be found in the following sections:
 - [Version Coverage Map](./docs/features/version-coverage-map.md)
 - [Core Capabilities](./docs/features/core-capabilities.md)
 - [252 operator matrix](../gitops/docs/roadmaps/game-server-252-operator-matrix.md)
+
+## Issues
+
+Issues for this repository are tracked in Jira, in the [GS project](https://polyhydra.atlassian.net/browse/GS), under the label `gh-docker-7daystodie`. GitHub Issues here are no longer used for new work, and the open ones were moved to Jira on 2026-12-11.
